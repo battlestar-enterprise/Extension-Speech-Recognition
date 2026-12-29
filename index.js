@@ -18,8 +18,10 @@ import { MistralSttProvider } from './mistral.js';
 import { ChutesSttProvider } from './chutes.js';
 import { ZaiSttProvider } from './zai.js';
 import { ElevenLabsSttProvider } from './elevenlabs.js';
+import { OpenAICompatibleSttProvider } from './openai-compatible.js';
 export { MODULE_NAME };
 export { activateMicIcon, deactivateMicIcon };
+
 
 const MODULE_NAME = 'Speech Recognition';
 const DEBUG_PREFIX = '<Speech Recognition module> ';
@@ -41,6 +43,7 @@ let sttProviders = {
     'Z.AI': ZaiSttProvider,
     Vosk: VoskSttProvider,
     Streaming: StreamingSttProvider,
+    'OpenAI Compatible': OpenAICompatibleSttProvider,
 };
 
 let sttProvider = null;
